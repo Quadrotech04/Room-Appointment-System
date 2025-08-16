@@ -121,20 +121,24 @@ header p {
 
 .modal-content {
     background-color: #fefefe;
-    margin: 10% auto;
-    padding: 30px;
-    border: 1px solid #888;
-    width: 80%;
-    max-width: 600px;
-    border-radius: 8px;
+    width: 95vw;
+    max-width: 350px;
+    padding: 16px;
+    border-radius: 10px;
     position: relative;
     box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    /* Center modal */
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    margin: 0;
 }
 
 .close-btn {
     color: #aaa;
     position: absolute;
-    top: 15px;
+    top: 5px;
     right: 25px;
     font-size: 28px;
     font-weight: bold;
